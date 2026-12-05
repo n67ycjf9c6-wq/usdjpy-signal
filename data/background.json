@@ -1,13 +1,13 @@
 {
   "version": "4.2.2",
-  "updatedAt": "2026-12-05T16:36:42+00:00",
+  "updatedAt": "2026-12-05T22:51:09+00:00",
   "status": "ok",
   "errors": [],
   "source": "biquote OHLC (confirmed candles) + quote snapshots",
   "disclaimer": "Rolling OHLC is not 15-second tick data. Missing bars are not interpolated. Market closures may create gaps.",
   "collection": {
-    "previousSavedAt": "2026-12-05T07:41:09+00:00",
-    "minutesSincePreviousSave": 535.6,
+    "previousSavedAt": "2026-12-05T16:36:42+00:00",
+    "minutesSincePreviousSave": 374.5,
     "intervalMinutesExpected": 10,
     "largeRunGap": true,
     "fetch": {
@@ -454,6 +454,15 @@
     },
     {
       "capturedAt": "2026-12-05T16:36:42+00:00",
+      "quoteAt": "2026-12-04T21:58:46Z",
+      "mid": 160.71,
+      "bid": 160.704,
+      "ask": 160.716,
+      "marketState": "closed",
+      "stale": true
+    },
+    {
+      "capturedAt": "2026-12-05T22:51:09+00:00",
       "quoteAt": "2026-12-04T21:58:46Z",
       "mid": 160.71,
       "bid": 160.704,
