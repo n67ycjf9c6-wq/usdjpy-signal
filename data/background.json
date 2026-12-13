@@ -1,29 +1,29 @@
 {
   "version": "4.2.2",
-  "updatedAt": "2026-12-13T06:25:08+00:00",
+  "updatedAt": "2026-12-13T22:08:24+00:00",
   "status": "ok",
   "errors": [],
   "source": "biquote OHLC (confirmed candles) + quote snapshots",
   "disclaimer": "Rolling OHLC is not 15-second tick data. Missing bars are not interpolated. Market closures may create gaps.",
   "collection": {
-    "previousSavedAt": "2026-12-12T16:01:53+00:00",
-    "minutesSincePreviousSave": 863.3,
+    "previousSavedAt": "2026-12-13T06:25:08+00:00",
+    "minutesSincePreviousSave": 943.3,
     "intervalMinutesExpected": 10,
     "largeRunGap": true,
     "fetch": {
       "1m": {
         "fetched": 300,
-        "newBars": 0,
+        "newBars": 4,
         "archived": 1440,
-        "sourceOldestAt": "2026-12-11T16:58:00Z",
-        "sourceNewestAt": "2026-12-11T21:57:00Z"
+        "sourceOldestAt": "2026-12-11T17:02:00Z",
+        "sourceNewestAt": "2026-12-13T22:07:00Z"
       },
       "1h": {
         "fetched": 168,
-        "newBars": 0,
+        "newBars": 1,
         "archived": 336,
-        "sourceOldestAt": "2026-12-02T20:00:00Z",
-        "sourceNewestAt": "2026-12-11T20:00:00Z"
+        "sourceOldestAt": "2026-12-02T21:00:00Z",
+        "sourceNewestAt": "2026-12-11T21:00:00Z"
       }
     },
     "note": "Execution gaps cannot always be recovered if the provider's rolling OHLC history has expired."
@@ -604,42 +604,19 @@
       "ask": 161.402,
       "marketState": "closed",
       "stale": true
+    },
+    {
+      "capturedAt": "2026-12-13T22:08:24+00:00",
+      "quoteAt": "2026-12-13T22:08:03Z",
+      "mid": 161.3615,
+      "bid": 161.348,
+      "ask": 161.375,
+      "marketState": "open",
+      "stale": false
     }
   ],
   "bars": {
     "1m": [
-      {
-        "openTime": "2026-12-09T07:15:00Z",
-        "open": 161.3215,
-        "high": 161.3225,
-        "low": 161.3125,
-        "close": 161.3185,
-        "tickVolume": 32
-      },
-      {
-        "openTime": "2026-12-09T07:16:00Z",
-        "open": 161.3175,
-        "high": 161.3175,
-        "low": 161.3035,
-        "close": 161.3065,
-        "tickVolume": 32
-      },
-      {
-        "openTime": "2026-12-09T07:17:00Z",
-        "open": 161.3055,
-        "high": 161.3065,
-        "low": 161.2945,
-        "close": 161.2985,
-        "tickVolume": 41
-      },
-      {
-        "openTime": "2026-12-09T07:18:00Z",
-        "open": 161.2975,
-        "high": 161.3005,
-        "low": 161.2775,
-        "close": 161.2785,
-        "tickVolume": 30
-      },
       {
         "openTime": "2026-12-09T07:19:00Z",
         "open": 161.2775,
@@ -12127,17 +12104,41 @@
         "low": 161.397,
         "close": 161.397,
         "tickVolume": 15
+      },
+      {
+        "openTime": "2026-12-11T21:58:00Z",
+        "open": 161.396,
+        "high": 161.396,
+        "low": 161.3715,
+        "close": 161.373,
+        "tickVolume": 27
+      },
+      {
+        "openTime": "2026-12-13T22:05:00Z",
+        "open": 161.3675,
+        "high": 161.3675,
+        "low": 161.3635,
+        "close": 161.3635,
+        "tickVolume": 6
+      },
+      {
+        "openTime": "2026-12-13T22:06:00Z",
+        "open": 161.362,
+        "high": 161.3635,
+        "low": 161.362,
+        "close": 161.3635,
+        "tickVolume": 3
+      },
+      {
+        "openTime": "2026-12-13T22:07:00Z",
+        "open": 161.3615,
+        "high": 161.3645,
+        "low": 161.3615,
+        "close": 161.3625,
+        "tickVolume": 4
       }
     ],
     "1h": [
-      {
-        "openTime": "2026-11-23T18:00:00Z",
-        "open": 159.2795,
-        "high": 159.2895,
-        "low": 159.0815,
-        "close": 159.1285,
-        "tickVolume": 2212
-      },
       {
         "openTime": "2026-11-23T19:00:00Z",
         "open": 159.1265,
@@ -14817,21 +14818,29 @@
         "low": 161.3555,
         "close": 161.3965,
         "tickVolume": 1291
+      },
+      {
+        "openTime": "2026-12-11T21:00:00Z",
+        "open": 161.392,
+        "high": 161.411,
+        "low": 161.365,
+        "close": 161.373,
+        "tickVolume": 926
       }
     ]
   },
   "quality": {
     "1m": {
       "count": 1440,
-      "missingBetweenBars": 2323,
-      "largestGapMinutes": 667.0,
-      "lastClosedAt": "2026-12-11T21:57:00Z"
+      "missingBetweenBars": 5209,
+      "largestGapMinutes": 2887.0,
+      "lastClosedAt": "2026-12-13T22:07:00Z"
     },
     "1h": {
       "count": 336,
       "missingBetweenBars": 99,
       "largestGapMinutes": 3000.0,
-      "lastClosedAt": "2026-12-11T20:00:00Z"
+      "lastClosedAt": "2026-12-11T21:00:00Z"
     }
   }
 }
